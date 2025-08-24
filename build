@@ -1,0 +1,4 @@
+#!/bin/bash
+
+g++ -std=c++17 -o tokenizer ./src/tokenizer.cpp
+g++ -std=c++17 -o parser ./src/parser.cpp
